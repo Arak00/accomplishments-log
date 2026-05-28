@@ -1,0 +1,20 @@
+# Local config — never commit your filled-in routine prompts or personal details
+config.yaml
+config.*.yaml
+!config.example.yaml
+
+# Rendered prompts (output of the substitution helper)
+prompts/rendered/
+*.rendered.md
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tool-local caches that aren't part of the repo
+.code-review-graph/
+__pycache__/
+*.pyc

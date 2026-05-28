@@ -1,0 +1,87 @@
+# accomplishments-log — example configuration
+#
+# Copy this file to `config.yaml` and fill in your details.
+# `config.yaml` is gitignored — never commit it.
+
+user:
+  display_name: "Sam Rivera"           # your full name as it appears in Slack/GitHub
+  display_name_first: "Sam"            # used when matching first-name praise in transcripts
+  slack_id: "UEXAMPLE001"              # find at: Slack profile → ⋮ → Copy member ID
+  email: "alex@example.com"
+  github_handles:                      # try in order; first match wins on 404
+    - "samrivera"
+    - "sam-rivera"
+    - "srivera"
+
+github:
+  repos:                               # repos to include in the scan
+    - "your-org/repo-one"
+    - "your-org/repo-two"
+    - "your-personal/side-project"
+
+# Quarterly themes — the Actions Log maps each accomplishment to one of these.
+# Write them the way you'd say them out loud to your manager.
+goals:
+  - "MCP launch (Minimum Competitive Product, late-June 2026)"
+  - "Community standalone vision"
+  - "Operator dashboard"
+  - "Translations platform"
+  - "Operator groups"
+
+output:
+  drive_folder: "Accomplishments Log"  # folder in My Drive root
+  praise_doc_name: "Praise Log"
+  actions_doc_name: "Actions Log"
+  format: "google_doc"                 # "google_doc" or "markdown"
+
+delivery:
+  channel: "slack_dm"                  # only "slack_dm" supported at v0.1
+  recipient_id: "UEXAMPLE001"          # usually same as user.slack_id
+
+schedule:
+  praise:
+    cron: "0 15 * * 5"                 # Fri 15:00 UTC = 17:00 CEST
+    timezone: "Europe/Paris"           # documentation only; cron itself is UTC
+  actions:
+    cron: "0 7 1 * *"                  # 1st of month at 07:00 UTC = 09:00 CEST
+    timezone: "Europe/Paris"
+
+filters:
+  # Praise patterns — broad recall, low precision. The user triages.
+  praise_patterns:
+    - "thanks"
+    - "thank you"
+    - "great work"
+    - "well done"
+    - "amazing"
+    - "awesome"
+    - "love this"
+    - "kudos"
+    - "nice job"
+    - "excellent"
+    - "you nailed"
+    - "brilliant"
+    - "fantastic"
+    - "this is gold"
+    - "super helpful"
+    - "life saver"
+    - "you saved"
+    - "perfect"
+    - "exactly"
+    - "beautifully"
+    - "this rocks"
+    - "🙏"
+    - "🔥"
+    - "👏"
+    - "💯"
+    - "ship it"
+    - "lgtm"
+
+  # Bot accounts to skip across GitHub and Slack
+  skip_bots:
+    - "github-actions"
+    - "dependabot"
+    - "renovate"
+    - "vercel"
+    - "netlify"
+    - "slackbot"
