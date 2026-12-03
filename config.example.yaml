@@ -7,7 +7,7 @@ user:
   display_name: "Sam Rivera"           # your full name as it appears in Slack/GitHub
   display_name_first: "Sam"            # used when matching first-name praise in transcripts
   slack_id: "UEXAMPLE001"              # find at: Slack profile → ⋮ → Copy member ID
-  email: "alex@example.com"
+  email: "sam@example.com"
   github_handles:                      # try in order; first match wins on 404
     - "samrivera"
     - "sam-rivera"
@@ -22,11 +22,11 @@ github:
 # Quarterly themes — the Actions Log maps each accomplishment to one of these.
 # Write them the way you'd say them out loud to your manager.
 goals:
-  - "MCP launch (Minimum Competitive Product, late-June 2026)"
-  - "Community standalone vision"
-  - "Operator dashboard"
-  - "Translations platform"
-  - "Operator groups"
+  - "Flow GA launch (Q2 2026)"
+  - "Pricing v2 rollout"
+  - "Enterprise readiness"
+  - "Onboarding overhaul"
+  - "Platform reliability"
 
 output:
   drive_folder: "Accomplishments Log"  # folder in My Drive root

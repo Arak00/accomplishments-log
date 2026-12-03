@@ -6,10 +6,10 @@ from your config.yaml. Any templating tool works: envsubst, jinja2, sed, or
 manual find-and-replace.
 
 Placeholders used below:
-  {{user.display_name}}       e.g. "Alex Cartier"
+  {{user.display_name}}       e.g. "Sam Rivera"
   {{user.slack_id}}           e.g. "UEXAMPLE001"
-  {{user.email}}              e.g. "alex@example.com"
-  {{user.github_handles_csv}} e.g. "alexcartier, alexandre-cartier, acartier"
+  {{user.email}}              e.g. "sam@example.com"
+  {{user.github_handles_csv}} e.g. "samrivera, sam-rivera, srivera"
   {{output.drive_folder}}     e.g. "Accomplishments Log"
   {{output.praise_doc_name}}  e.g. "Praise Log"
   {{filters.praise_patterns}} comma-joined string of praise patterns
@@ -56,8 +56,8 @@ WHAT TO DO
       - Drive `search_files`: `mimeType='application/vnd.google-apps.document' AND (name contains 'Notes:' OR name contains 'Notes by Gemini' OR name contains 'Meeting notes' OR name contains 'Gemini') AND modifiedTime >= 'YYYY-MM-DDT00:00:00Z'`.
       - For each candidate, `read_file_content`. Confirm it's a transcript (speaker labels, timestamps, attendee list).
       - Scan transcript text for praise directed at the user:
-        - Attributed: `Andrea: {{user.display_name_first}} did a great job on the spec.` → capture speaker + verbatim.
-        - Indirect: `Andrea: {{user.display_name_first}}'s framing on X was exactly right.` → capture speaker.
+        - Attributed: `Maya: {{user.display_name_first}} did a great job on the spec.` → capture speaker + verbatim.
+        - Indirect: `Maya: {{user.display_name_first}}'s framing on X was exactly right.` → capture speaker.
         - Direct "you" with unambiguous context.
       - Skip self-praise and template/bot summaries.
 

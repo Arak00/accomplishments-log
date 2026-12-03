@@ -5,10 +5,10 @@ Render this file by substituting every {{placeholder}} with the matching value
 from your config.yaml.
 
 Placeholders used below:
-  {{user.display_name}}       e.g. "Alex Cartier"
+  {{user.display_name}}       e.g. "Sam Rivera"
   {{user.slack_id}}           e.g. "UEXAMPLE001"
-  {{user.email}}              e.g. "alex@example.com"
-  {{user.github_handles_csv}} e.g. "alexcartier, alexandre-cartier, acartier"
+  {{user.email}}              e.g. "sam@example.com"
+  {{user.github_handles_csv}} e.g. "samrivera, sam-rivera, srivera"
   {{github.repos_list}}       newline-separated list of "org/repo"
   {{goals.list}}              markdown bullet list of quarterly themes
   {{output.drive_folder}}     e.g. "Accomplishments Log"
